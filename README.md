@@ -28,12 +28,19 @@ Se alguma das variáveis acima estiver vazia, não preenchida ou ainda entre <co
 1. Pesquise (na web, se tiver acesso) as melhores soluções possíveis para o meu projeto, considerando a descrição dele.
 2. Apresente as opções com prós, contras e a sua recomendação.
 3. Espere eu escolher a que mais combina com o projeto antes de seguir adiante.
+4. Depois que eu escolher, grave o valor escolhido no AGENTS.md, no lugar do respectivo <colchete>.
 Só depois de todas as variáveis estarem definidas, continue o grilling.
 ```
 
 ---
 
 ## 0. Setup
+
+### 0.0 Gravar as variáveis no AGENTS.md
+
+Copie o `AGENTS.md` deste roteiro para a raiz do projeto e substitua os `<colchetes>` pelas variáveis do projeto (a tabela do início explica cada uma). Variável ainda não decidida pode ficar em branco: o bloco "Variáveis em branco" (acima) faz o agente pesquisar opções e gravar a sua escolha no mesmo arquivo.
+
+O `AGENTS.md` fica guardado no projeto, e o `CLAUDE.md` o importa com `@AGENTS.md` (passo 0.3). Assim o agente lê as variáveis em toda sessão, e você usa os mesmos valores nos prompts sem se preocupar em lembrá-los.
 
 ### 0.1 Abrir o Claude Code no projeto
 
